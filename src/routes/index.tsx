@@ -13,9 +13,9 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "Sai Kirpa PG — Premium Boys & Girls PG in Mohali Sector 71" },
+      { title: "Sai Kripa PG — Premium Boys & Girls PG in Mohali Sector 71" },
       { name: "description", content: "Fully furnished, safe & affordable paying guest accommodation for boys and girls in Mohali Sector 71. AC rooms, 3 meals, WiFi, 24/7 security." },
-      { property: "og:title", content: "Sai Kirpa PG — Premium PG in Mohali" },
+      { property: "og:title", content: "Sai Kripa PG — Premium PG in Mohali" },
       { property: "og:description", content: "Your home away from home. Safe, comfortable & affordable PG accommodation in Mohali Sector 71." },
     ],
   }),

@@ -19,7 +19,7 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 lg:px-8">
         <a href="#hero" className="flex items-center gap-2 text-primary-foreground">
           <Home className="h-6 w-6" />
-          <span className="text-xl font-bold tracking-tight font-heading">Sai Kirpa PG</span>
+          <span className="text-xl font-bold tracking-tight font-heading">Sai Kripa PG</span>
         </a>
 
         {/* Desktop */}

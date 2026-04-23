@@ -15,7 +15,7 @@ export default function Footer() {
         <div className="flex flex-col items-center gap-6 md:flex-row md:justify-between">
           <div className="flex items-center gap-2">
             <Home className="h-6 w-6" />
-            <span className="text-lg font-bold tracking-tight">Sai Kirpa PG</span>
+            <span className="text-lg font-bold tracking-tight">Sai Kripa PG</span>
           </div>
           <nav className="flex flex-wrap justify-center gap-4">
             {links.map((l) => (
@@ -29,7 +29,7 @@ export default function Footer() {
           Your home away from home — safe, comfortable &amp; affordable
         </p>
         <div className="mt-6 border-t border-primary-foreground/10 pt-6 text-center text-xs text-primary-foreground/40">
-          © {new Date().getFullYear()} Sai Kirpa PG. All rights reserved.
+          © {new Date().getFullYear()} Sai Kripa PG. All rights reserved.
         </div>
       </div>
     </footer>

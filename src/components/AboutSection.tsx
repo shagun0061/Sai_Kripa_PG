@@ -4,7 +4,7 @@ export default function AboutSection() {
   return (
     <section id="about" className="bg-surface py-20">
       <div className="mx-auto max-w-4xl px-4 text-center">
-        <h2 className="text-3xl font-bold text-foreground sm:text-4xl">About Sai Kirpa PG</h2>
+        <h2 className="text-3xl font-bold text-foreground sm:text-4xl">About Sai Kripa PG</h2>
         <div className="mx-auto mt-3 h-1 w-16 rounded-full bg-warm" />
         <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
           We provide fully furnished, safe, and hygienic paying guest accommodation for boys and girls
