@@ -25,7 +25,9 @@ export default function ContactSection() {
         <div className="text-center">
           <h2 className="text-3xl font-bold text-foreground sm:text-4xl">Get In Touch</h2>
           <div className="mx-auto mt-3 h-1 w-16 rounded-full bg-warm" />
-          <p className="mt-4 text-muted-foreground">Send us an enquiry and we&apos;ll get back to you</p>
+          <p className="mt-4 text-muted-foreground">
+            Looking for a PG in Sector 71, Mohali (SAS Nagar)? Send us an enquiry and we&apos;ll get back to you.
+          </p>
         </div>
 
         <div className="mt-12 grid gap-10 lg:grid-cols-5">
@@ -73,7 +75,7 @@ export default function ContactSection() {
               <div className="mt-4 flex flex-col gap-4">
                 <div className="flex items-start gap-3">
                   <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-                  <p className="text-sm text-muted-foreground">Sector 71, Mohali, Punjab, India</p>
+                  <p className="text-sm text-muted-foreground">Sector 71, Mohali (SAS Nagar), Punjab, India</p>
                 </div>
                 <div className="flex items-start gap-3">
                   <Phone className="mt-0.5 h-5 w-5 shrink-0 text-primary" />

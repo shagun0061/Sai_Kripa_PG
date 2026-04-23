@@ -8,13 +8,13 @@ export default function AboutSection() {
         <div className="mx-auto mt-3 h-1 w-16 rounded-full bg-warm" />
         <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
           We provide fully furnished, safe, and hygienic paying guest accommodation for boys and girls
-          separately. Located in the heart of Mohali, Sector 71, we are the top choice for students and
-          working professionals seeking a comfortable and affordable stay.
+          separately. Located in Sector 71, Mohali (SAS Nagar), Punjab, we are a trusted choice for
+          students and working professionals seeking a comfortable and affordable stay.
         </p>
         <div className="mt-12 grid gap-8 sm:grid-cols-3">
           {[
             { icon: Shield, title: "Safe & Secure", desc: "24/7 CCTV surveillance and security guard on premises" },
-            { icon: MapPin, title: "Prime Location", desc: "Sector 71, Mohali — close to IT parks and universities" },
+            { icon: MapPin, title: "Prime Location", desc: "Sector 71, Mohali (SAS Nagar) — close to IT parks and universities" },
             { icon: Users, title: "Separate Wings", desc: "Fully separate floors for boys and girls" },
           ].map((item) => (
             <div key={item.title} className="flex flex-col items-center gap-3">

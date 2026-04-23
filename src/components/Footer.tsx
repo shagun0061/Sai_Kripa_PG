@@ -26,7 +26,7 @@ export default function Footer() {
           </nav>
         </div>
         <p className="mt-4 text-center text-xs text-primary-foreground/50">
-          Your home away from home — safe, comfortable &amp; affordable
+          Your home away from home in Sector 71, Mohali (SAS Nagar) — safe, comfortable &amp; affordable
         </p>
         <div className="mt-6 border-t border-primary-foreground/10 pt-6 text-center text-xs text-primary-foreground/40">
           © {new Date().getFullYear()} Sai Kripa PG. All rights reserved.
